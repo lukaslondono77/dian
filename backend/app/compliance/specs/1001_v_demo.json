@@ -1,0 +1,12 @@
+{
+  "format": "1001",
+  "version": "v_demo",
+  "columns": [
+    { "name": "NIT", "type": "string" },
+    { "name": "Concepto", "type": "string" },
+    { "name": "Valor", "type": "decimal(18,2)" }
+  ],
+  "notes": "Demo mapping from normalized ledger entries; placeholder for real DIAN mapping."
+}
+
+

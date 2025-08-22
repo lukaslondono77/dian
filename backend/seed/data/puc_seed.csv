@@ -1,0 +1,19 @@
+account_code,name,level,nature,parent_code
+1,Activo,1,D,
+11,Disponible,2,D,1
+1105,Caja,4,D,11
+1110,Bancos,4,D,11
+13,Deudores,2,D,1
+1305,Clientes,4,D,13
+2,Pasivo,1,C,
+22,Proveedores,2,C,2
+2205,Proveedores nacionales,4,C,22
+4,Patrimonio,1,C,
+41,Ingresos operacionales,2,C,4
+4135,Ingresos por ventas,4,C,41
+5,Gastos,1,D,
+51,Gastos de administración,2,D,5
+5105,Gastos de nómina,4,D,51
+53,Gastos de ventas,2,D,5
+5305,Publicidad,4,D,53
+

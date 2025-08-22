@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editor/OS
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Docker artifacts
+**/.pytest_cache/
+**/.mypy_cache/
+
+# Build artifacts
+coverage/
+
+# Local data
+minio/
+seed/*.tmp

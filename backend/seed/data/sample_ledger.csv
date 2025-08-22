@@ -1,0 +1,6 @@
+date,account_code,account_name,tercero_nit,tercero_name,debit,credit,voucher,period,description
+2024-01-05,1105,Caja,80012345,Juan Perez,100000,0,RC-001,2024-01,Ingreso caja
+2024-01-05,4135,Ingresos por ventas,80012345,Juan Perez,0,100000,RC-001,2024-01,Venta contado
+2024-01-10,1110,Bancos,90054321,Acme SAS,50000,0,RC-002,2024-01,Consignacion
+2024-01-10,4135,Ingresos por ventas,90054321,Acme SAS,0,50000,RC-002,2024-01,Venta transferencia
+
